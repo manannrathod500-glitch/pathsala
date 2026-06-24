@@ -1,0 +1,6 @@
+{
+  "name": "Pathshala CRM",
+  "description": "A comprehensive student management system and dashboard for educators and administrators to manage class profiles, fees, attendance, and logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
